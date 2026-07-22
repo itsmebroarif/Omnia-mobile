@@ -1,0 +1,6 @@
+{
+  "name": "OmniaApp",
+  "description": "Integrated productivity ecosystem for task management, note-taking, habit tracking, finance, and invoicing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
